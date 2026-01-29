@@ -63,7 +63,7 @@ No installations required. A simple browser is enough.
 
 ### 🖥️ Run Locally
 
-git clone https://github.com/naveenks2708/Flipbook-Portfolio-Website.git
+git clone https://github.com/Naveenks2708/Flipbook-Portfolio-Website.git
 
 cd Flipbook-Portfolio-Website
 
