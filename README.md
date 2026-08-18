@@ -3,11 +3,6 @@
 An immersive and interactive **3D Flipbook Portfolio Website** built using **HTML, CSS, and JavaScript**.  
 This project showcases your personal profile, skills, experience, and projects in a unique **book-style animated interface**, featuring smooth page-turn effects and a modern UI.
 
-## 🌟 Demo
-
-👉 **Live Demo:** *(Add your deployed link here)*  
-👉 **Project Preview:** *(Add screenshots or GIFs here)*
-
 ## 🚀 Features
 
 ### 🎨 3D Flipbook Animation
